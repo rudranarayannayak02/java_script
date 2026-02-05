@@ -75,12 +75,6 @@ const books = [
     publishYear: 1997,
     edition: 4
   },
-  {
-    title: "Rich Dad Poor Dad (Indian Edition)",
-    genre: "Personal Finance",
-    publishYear: 2016,
-    edition: 9
-  }
 ];
 
 const userBooks= books.filter(bk=> bk.edition===4)
